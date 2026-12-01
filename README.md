@@ -26,6 +26,12 @@ Our team built this Code Fuzion 2026 prototype at LPU to route English, Hinglish
 
 [Live prototype](https://hinglish-complaint-router.netlify.app/)
 
+### [MedPulse Command hospital resource forecasting](projects/medpulse/README.md)
+
+I contributed to this Team Vitalytics prototype at TECH4SOCIETY 2026. The dashboard uses synthetic hospital operations data to compare 14-day demand forecasts and simulate how a surge could affect bed capacity, staffing, and medicine stock.
+
+[Live demo](https://medpulse-gules-zeta.vercel.app/)
+
 ## Skills and credentials
 
 - **Excel and Power BI:** financial benchmarking, dashboard design and business reporting.
