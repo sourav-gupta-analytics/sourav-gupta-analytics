@@ -73,6 +73,8 @@ The local shared API is intended for synthetic data in a controlled environment.
 
 ## Attribution
 
-Hackathon participation/project reported by Sourav Gupta. Individual contribution breakdown, teammates and competition ranking have not been independently established. The original project README declares ChatGPT/Codex assistance for prompt analysis, implementation and synthetic tests. No award or solo authorship is claimed.
+Sourav Gupta’s participation in Code Fuzion is documented by a certificate dated 20 November 2026. [View participation certificate (PDF)](https://souravgupta.vercel.app/credentials/experience/code-fuzion-participation-certificate.pdf)
+
+Individual contribution breakdown, teammates and competition ranking have not been independently established. The original project README declares ChatGPT/Codex assistance for prompt analysis, implementation and synthetic tests. No award or solo authorship is claimed.
 
 Source: supplied CampusDesk project archive and official Code Fuzion 2026 M1 problem statement (pp. 1–2). Source code and original Git history remain in the supplied archive; this page documents the project rather than republishing team code.
