@@ -6,7 +6,7 @@
 
 [Portfolio](https://souravgupta.vercel.app/) · [Résumé](https://souravgupta.vercel.app/sourav-gupta-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/souravguptaanalyst/) · [Behance](https://www.behance.net/souravgupta38)
 
-I use Excel, SQL and Power BI to explain changes in financial performance, customer retention and delivery. My background is in marketing management and broadband customer-care operations, where I led a 12-person team and tracked service KPIs.
+I use Excel, SQL and Power BI to explain changes in financial performance, customer retention and delivery. My background is in marketing management and broadband technical support.
 
 ## Selected projects
 
@@ -42,7 +42,7 @@ I contributed to this Team Vitalytics prototype at TECH4SOCIETY 2026. The dashbo
 
 - **MBA, Business Analytics** at Lovely Professional University, Punjab, 2026–2028.
 - **BBA, Marketing Management** at Devi Ahilya Vishwavidyalaya, Indore.
-- **Team Leader, broadband customer care** at Altruist Technologies Pvt Ltd, Indore.
+- **L4 Technical Support Executive** at Altruist Technologies Pvt Ltd, Indore. I used M Power for broadband technical support and was promoted from L1 to L4 within 15–16 days.
 - **Social Media Management Intern** at Shark Outreach. [View experience](https://souravgupta.vercel.app/#experience)
 
 I’m interested in BI and business analytics internships. My next priorities are to document individual project contributions more clearly and validate CampusDesk on new examples. [Connect on LinkedIn](https://www.linkedin.com/in/souravguptaanalyst/)
